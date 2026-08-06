@@ -3,10 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --webpack --port 3000",
-    "dev:turbo": "next dev --turbopack",
-    "build": "cross-env NODE_OPTIONS=--max-old-space-size=8192 next build --webpack",
-    "start": "next start",
+    "dev": "node init && next dev --webpack --port 3000",
+    "dev:turbo": "node init && next dev --turbopack",
+    "build": "node init && cross-env NODE_OPTIONS=--max-old-space-size=8192 next build --webpack",
+    "start": "node init && next start",
     "lint": "eslint",
     "type-check": "tsc --noEmit"
   },
